@@ -1,6 +1,7 @@
 [tools]
 bun = "latest"
 delta = "latest"
+ffmpeg = "latest"
 gcloud = "latest"
 gh = "latest"
 "github:getsentry/XcodeBuildMCP" = "latest"
@@ -8,12 +9,13 @@ gh = "latest"
 herdr = "latest"
 lazygit = "latest"
 node = "24"
+"npm:@remotion/cli" = "latest"
 opencode = "latest"
 "npm:@opencode-ai/cli" = { version = "0.0.0-next-17400", allow_builds = ["@opencode-ai/cli"] }
-"npm:@bitkyc08/opencodex" = "2.12.0"
 pi = "latest"
 python = "3.13"
 starship = "latest"
+vercel = "latest"
 yazi = "latest"
 
 [env]

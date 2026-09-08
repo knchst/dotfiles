@@ -1,4 +1,4 @@
 interface:
-  display_name: "セルフ改善"
-  short_description: "過去タスクから改善ルールを根拠付きで日本語提案します"
+  display_name: "Self Improve"
+  short_description: "Proposes evidence-backed improvements in Japanese based on recent tasks"
   default_prompt: "Use $self-improve to inspect recent tasks and propose evidence-backed improvements in Japanese."

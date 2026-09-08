@@ -55,7 +55,7 @@ is_selected() {
     fi
 
     case $1 in
-        .codex/*|.claude/*|.config/opencode/*)
+        .codex/*|.cursor/*|.claude/*|.config/opencode/*)
             return 0
             ;;
         *)

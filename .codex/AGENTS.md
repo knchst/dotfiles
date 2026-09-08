@@ -1,3 +1,8 @@
+---
+description: Global agent instructions shared by Codex and Cursor
+alwaysApply: true
+---
+
 ## 1. Think Before Coding
 
 **Don't assume. Don't hide confusion. Surface tradeoffs.**
@@ -61,5 +66,11 @@ Strong success criteria let you loop independently. Weak criteria ("make it work
 
 ## 5. Slack
 
-- For any Slack task, use the `agent-slack` skill and its CLI.
+- For any Slack task, use the `agent-slack` CLI.
 - Prefer `agent-slack` over browser or UI automation for Slack reads, searches, and writes unless the user explicitly requests another method.
+
+
+## 6. Knowledge Base
+
+- Use the Craft MCP as the canonical knowledge base.
+- Search and read relevant documents through the Craft connector when a task depends on prior decisions, project context, or personal knowledge.
