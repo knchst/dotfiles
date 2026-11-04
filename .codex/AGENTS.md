@@ -21,6 +21,7 @@ alwaysApply: true
 ## Code and Documentation
 
 - When repository documentation and existing code disagree, follow the conventions used in the existing code.
+- When you change code, update the documentation that describes it in the same commit so that it matches reality.
 - In the final response, list every inconsistency you found between the documentation and the code.
 
 ## Code Structure
