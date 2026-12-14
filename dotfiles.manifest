@@ -6,10 +6,8 @@ link .codex/AGENTS.md
 seed .codex/config.toml
 link .codex/hooks.json
 link .codex/pets
-link .cursor/rules/global.mdc
 link .claude/CLAUDE.md
 seed .claude/settings.json
-link .claude/statusline-command.sh
 link .config/opencode/opencode.json
 link .config/opencode/oh-my-opencode-slim.json
 link .config/opencode/tui.json
